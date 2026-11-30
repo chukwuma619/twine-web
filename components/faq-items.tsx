@@ -12,7 +12,7 @@ export const questions: { q: string; a: ReactNode }[] = [
   },
   {
     q: "What if I pay and they don't release?",
-    a: "Leave the receipt in the chat and open a dispute while the coins are still locked, if that desk has a solver. The seller can still release. The solver can pay you or let the hold expire. The hold does not pause.",
+    a: "Open a dispute while the coins are still locked, if that desk has a solver. The seller can still release. The solver reads the sealed chat and can pay you or let the hold expire. The hold does not pause.",
   },
   {
     q: "What if I lock coins and they never pay?",
