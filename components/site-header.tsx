@@ -37,7 +37,12 @@ export function SiteHeader() {
                 <Button
                   key={link.href}
                   nativeButton={false}
-                  render={<Link href={link.href} />}
+                  render={
+                    <Link
+                      href={link.href}
+                      aria-current={pathname === link.href ? "page" : undefined}
+                    />
+                  }
                   size="sm"
                 >
                   {link.label}
@@ -90,7 +95,13 @@ export function SiteHeader() {
                   <SheetClose
                     key={link.href}
                     nativeButton={false}
-                    render={<Link href={link.href} className={className} />}
+                    render={
+                      <Link
+                        href={link.href}
+                        aria-current={current ? "page" : undefined}
+                        className={className}
+                      />
+                    }
                   >
                     {link.label}
                   </SheetClose>
