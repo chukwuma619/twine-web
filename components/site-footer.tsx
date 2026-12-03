@@ -6,6 +6,7 @@ const footerLink =
 
 const pages = [
   { href: "/", label: "Home" },
+  { href: "/book", label: "Book" },
   { href: "/#how", label: "How it works" },
   { href: "/#why", label: "Why Twine" },
   { href: "/download", label: "Download" },

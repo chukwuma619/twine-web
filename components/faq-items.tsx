@@ -32,7 +32,7 @@ export const questions: { q: string; a: ReactNode }[] = [
   },
   {
     q: "Where is the order book?",
-    a: "In the app. This site explains the desk and hosts the download. It does not list live orders.",
+    a: "On this site, and in the app. The site reads the public posts from the relay. Taking one happens in the app.",
   },
   {
     q: "Can I run my own desk?",

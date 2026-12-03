@@ -18,6 +18,7 @@ import { BrandWordmark } from "./brand-wordmark";
 
 const links = [
   { href: "/", label: "Home" },
+  { href: "/book", label: "Book" },
   { href: "/#how", label: "How it works" },
   { href: "/#why", label: "Why Twine" },
   { href: "/download", label: "Download" },

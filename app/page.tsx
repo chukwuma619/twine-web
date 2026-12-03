@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BookSection } from "../components/live-orders";
 import { HeroScene } from "../components/illustrations";
 import { TradeStory } from "../components/trade-story";
 import { WhyTwine } from "../components/why-twine";
@@ -53,6 +54,14 @@ export default function Home() {
               </Button>
               <Button
                 nativeButton={false}
+                render={<Link href="#book" />}
+                variant="outline"
+                size="lg"
+              >
+                See the book
+              </Button>
+              <Button
+                nativeButton={false}
                 render={<Link href="#how" />}
                 variant="outline"
                 size="lg"
@@ -63,7 +72,11 @@ export default function Home() {
           </div>
           <HeroScene />
         </section>
+      </div>
 
+      <BookSection />
+
+      <div className="shell">
         <section id="how" className="section">
           <p className="eyebrow">How it works</p>
           <h2 className="section-title">
