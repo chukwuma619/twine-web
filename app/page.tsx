@@ -19,7 +19,7 @@ const tradeSteps = [
   },
   {
     title: "Pay",
-    body: "The seller sends account details in the encrypted chat. The buyer pays that account outside Twine, adds a receipt, and marks it sent.",
+    body: "The seller sends account details in the encrypted chat. The buyer pays that account outside Twine and marks it sent. A photo in the chat is optional.",
   },
   {
     title: "Release",

@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export const questions: { q: string; a: ReactNode }[] = [
   {
     q: "Who am I paying?",
-    a: "Another person who listed CKB. You agree the price on their post, then send naira, dollars, or whatever currency they listed to the account they share in the trade chat.",
+    a: "Another person who listed CKB. You agree the price on their post, then send dollars, euros, or whatever currency they listed to the account they share in the trade chat.",
   },
   {
     q: "Can Twine spend the locked CKB?",
@@ -12,7 +12,7 @@ export const questions: { q: string; a: ReactNode }[] = [
   },
   {
     q: "What if I pay and they don't release?",
-    a: "Leave the receipt in the chat and open a dispute while the coins are still locked, if that desk has a solver. The seller can still release. The solver can pay you or let the hold expire. The hold does not pause.",
+    a: "Open a dispute while the coins are still locked, if that desk has a solver. The seller can still release. The solver reads the sealed chat and can pay you or let the hold expire. The hold does not pause.",
   },
   {
     q: "What if I lock coins and they never pay?",
@@ -28,7 +28,7 @@ export const questions: { q: string; a: ReactNode }[] = [
   },
   {
     q: "Does Twine charge a fee?",
-    a: "This software charges no trading fee, keeps no rating, and takes no bond.",
+    a: "A hub can set a coordinator from 0 to 100. That number is the percentage it collects, and the app shows it. The default is zero. The percentage is split in half. The buyer invoices the trade minus their half, and the seller locks their half with the trade. The hub keeps both only after the buyer is paid. A trade that does not complete returns them. Twine keeps no rating and takes no bond.",
   },
   {
     q: "Where is the order book?",
