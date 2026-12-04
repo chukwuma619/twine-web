@@ -9,6 +9,7 @@ const pages = [
   { href: "/book", label: "Book" },
   { href: "/#how", label: "How it works" },
   { href: "/#why", label: "Why Twine" },
+  { href: "/#donate", label: "Donate" },
   { href: "/download", label: "Download" },
 ];
 

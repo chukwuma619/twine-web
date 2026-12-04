@@ -2,6 +2,7 @@ import Link from "next/link";
 import { BookSection } from "../components/live-orders";
 import { HeroScene } from "../components/illustrations";
 import { TradeStory } from "../components/trade-story";
+import { DonateForm } from "../components/donate-form";
 import { WhyTwine } from "../components/why-twine";
 import { Button } from "@/components/ui/button";
 
@@ -25,6 +26,21 @@ const tradeSteps = [
   {
     title: "Release",
     body: "The seller checks the money and releases. Twine pays the buyer's invoice. That payment settles the hold, and the buyer receives the CKB.",
+  },
+];
+
+const donationReasons = [
+  {
+    title: "The software",
+    body: "The coordinator and the app, and the work that keeps both moving.",
+  },
+  {
+    title: "The hub",
+    body: "The node that carries the book and receives these donations.",
+  },
+  {
+    title: "The site",
+    body: "This page, so people can find Twine and support it directly.",
   },
 ];
 
@@ -92,6 +108,36 @@ export default function Home() {
       </div>
 
       <WhyTwine />
+
+      <div className="shell">
+        <section id="donate" className="section">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="eyebrow">Donate</p>
+            <h2 className="section-title mx-auto">Support Twine.</h2>
+            <p className="lede mx-auto mt-5">
+              Twine is free and open source. A donation helps build the
+              software and keep the hub running. This round is testnet CKB.
+              Create an invoice and pay it from any Fiber wallet.
+            </p>
+          </div>
+          <ul className="mt-12 grid gap-4 sm:grid-cols-3">
+            {donationReasons.map((reason) => (
+              <li
+                key={reason.title}
+                className="border border-rule bg-cloth-2 px-6 py-8 text-center"
+              >
+                <h3 className="font-sans text-base font-semibold tracking-tight">
+                  {reason.title}
+                </h3>
+                <p className="mt-2 font-sans text-sm leading-relaxed text-ink-soft">
+                  {reason.body}
+                </p>
+              </li>
+            ))}
+          </ul>
+          <DonateForm />
+        </section>
+      </div>
     </main>
   );
 }
