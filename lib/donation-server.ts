@@ -28,7 +28,7 @@ const STATUSES: readonly DonationStatus[] = [
 export async function createDonation(amountCkb: string): Promise<DonationInvoice> {
   const amount = donationAmount(amountCkb);
   if (!amount) {
-    throw new DonationError("Enter at least 1,000 CKB.", 400);
+    throw new DonationError("Enter at least 100 CKB.", 400);
   }
   const payload = await callDaemon("/donate", {
     method: "POST",
@@ -161,7 +161,7 @@ function publicStatus(status: number): number {
 function messageFor(status: number): string {
   switch (status) {
     case 400:
-      return "Enter at least 1,000 CKB.";
+      return "Enter at least 100 CKB.";
     case 404:
       return "That invoice is not one of ours.";
     case 429:

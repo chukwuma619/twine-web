@@ -10,13 +10,13 @@ import {
   type DonationStatus,
 } from "@/lib/donation";
 
-const PRESETS = ["1000", "5000", "10000", "25000"];
+const PRESETS = ["100", "500", "1000", "5000"];
 const STORAGE_KEY = "twine-donation";
 
 type InvoiceView = DonationInvoice & { status: DonationStatus };
 
 export function DonateForm() {
-  const [amount, setAmount] = useState("1000");
+  const [amount, setAmount] = useState("100");
   const invoice = useSyncExternalStore(subscribeInvoice, readInvoice, emptyInvoice);
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
@@ -69,7 +69,7 @@ export function DonateForm() {
     event.preventDefault();
     const chosen = donationAmount(amount);
     if (!chosen) {
-      setError("Enter at least 1,000 CKB.");
+      setError("Enter at least 100 CKB.");
       return;
     }
     setPending(true);
@@ -143,7 +143,7 @@ export function DonateForm() {
               className="h-14 border border-rule bg-transparent px-4 font-sans text-base text-white outline-none focus:border-white aria-invalid:border-cut"
             />
           </label>
-          <p className="font-sans text-sm text-ink-soft">At least 1,000 CKB.</p>
+          <p className="font-sans text-sm text-ink-soft">At least 100 CKB.</p>
         </fieldset>
         <Button type="submit" size="lg" disabled={pending || !valid} className="w-fit">
           {pending ? "Creating" : "Create invoice"}

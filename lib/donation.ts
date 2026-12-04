@@ -11,7 +11,7 @@ export type DonationInvoice = {
 
 const AMOUNT = /^\d+(\.\d{1,8})?$/;
 const PAYMENT_HASH = /^(?:0x)?[0-9a-fA-F]{64}$/;
-const MIN_SHANNONS = BigInt(1000) * BigInt(100_000_000);
+const MIN_SHANNONS = BigInt(100) * BigInt(100_000_000);
 const MAX_SHANNONS = BigInt("9223372036854775807");
 
 export function donationAmount(raw: string): string | null {

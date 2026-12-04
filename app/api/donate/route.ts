@@ -16,13 +16,13 @@ export async function POST(request: Request) {
     text = await request.text();
   } catch {
     return NextResponse.json(
-      { error: "Enter at least 1,000 CKB." },
+      { error: "Enter at least 100 CKB." },
       { status: 400, headers: noStore },
     );
   }
   if (text.length > 512) {
     return NextResponse.json(
-      { error: "Enter at least 1,000 CKB." },
+      { error: "Enter at least 100 CKB." },
       { status: 400, headers: noStore },
     );
   }
@@ -31,7 +31,7 @@ export async function POST(request: Request) {
     body = JSON.parse(text) as unknown;
   } catch {
     return NextResponse.json(
-      { error: "Enter at least 1,000 CKB." },
+      { error: "Enter at least 100 CKB." },
       { status: 400, headers: noStore },
     );
   }
